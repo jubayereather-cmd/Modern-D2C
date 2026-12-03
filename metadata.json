@@ -1,0 +1,6 @@
+{
+  "name": "KovaCarry — Magnetic Modular Desk & Travel Dock",
+  "description": "Sleek dark-mode D2C storefront and express checkout for KovaCarry CNC-machined foldable magnetic charging docks and everyday carry hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
